@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px; /* change this: 80, 96, 112... */
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  color: #2f3d34;
+  background:
+    radial-gradient(circle at top right, rgba(115, 147, 112, 0.22), transparent 46%),
+    radial-gradient(circle at 14% 16%, rgba(73, 111, 84, 0.14), transparent 38%),
+    linear-gradient(150deg, #f4f4f1 0%, #eeeeec 52%, #e8ede6 100%);
+}
+
+::selection {
+  color: #2d4635;
+  background: #d9e1d4;
+}
+
+@layer components {
+  .section-container {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-card {
+    @apply rounded-2xl border border-slate-200 bg-brand-card p-6 shadow-soft backdrop-blur-sm sm:p-8;
+  }
+
+  .section-tag {
+    @apply inline-flex items-center rounded-full border border-sky-200 bg-sky-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-sky-700;
+  }
+}

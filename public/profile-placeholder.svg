@@ -1,0 +1,17 @@
+<svg width="820" height="940" viewBox="0 0 820 940" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="940" rx="34" fill="url(#bg)"/>
+  <circle cx="410" cy="332" r="184" fill="#BAE6FD"/>
+  <circle cx="410" cy="305" r="115" fill="#FFFFFF"/>
+  <path d="M366 287H454V329H496V372H454V414H366V372H324V329H366V287Z" fill="#0284C7"/>
+  <path d="M198 770C198 635.12 307.12 526 442 526H380C514.88 526 624 635.12 624 770V777H198V770Z" fill="#FFFFFF"/>
+  <rect x="197" y="777" width="427" height="70" rx="22" fill="#DBEAFE"/>
+  <text x="410" y="857" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#075985" font-weight="700">
+    Professional Nurse
+  </text>
+</svg>
